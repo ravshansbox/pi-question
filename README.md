@@ -32,3 +32,7 @@ This tool is only available in interactive TUI sessions. In RPC, JSON and print 
 npm install
 npm run check
 ```
+
+## Releases
+
+A push to `main` that passes the release checks creates a release, even for docs or CI changes. Features and breaking changes keep their usual version bumps; other changes get a patch release. Rapid pushes can be combined into one release.
