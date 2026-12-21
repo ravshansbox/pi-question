@@ -29,8 +29,8 @@ This tool is only available in interactive TUI sessions. In RPC, JSON and print 
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
